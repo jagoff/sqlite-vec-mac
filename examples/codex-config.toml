@@ -1,0 +1,7 @@
+[mcp_servers.sqlite_vec]
+command = "/Users/fer/.local/bin/sqlite-vec-mcp"
+
+[mcp_servers.sqlite_vec.env]
+DB_PATH = "/Users/fer/.local/state/sqlite-vec-mcp/vectors.db"
+VECTOR_DIMENSION = "1536"
+VEC_EXT_PATH = "/Users/fer/.local/share/sqlite-vec-mcp/node_modules/sqlite-vec-darwin-arm64/vec0.dylib"
